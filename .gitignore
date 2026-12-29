@@ -1,0 +1,17 @@
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+local.properties
+*.keystore
+*.jks
+*.pem
+*.key
+*.log
+*.db*
+*.csv
+*.aab
+*.apk
+!releases/1.1/BatteryWatch-phone.apk
+!releases/1.1/BatteryWatch-watch.apk
