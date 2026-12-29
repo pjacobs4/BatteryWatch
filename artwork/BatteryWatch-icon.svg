@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+  <title>BatteryWatch</title>
+  <circle cx="54" cy="54" r="36" fill="#102023"/>
+  <path d="M43,31L44.6,24Q45,21 48,21H60Q63,21 63.4,24L65,31Q54,27 43,31ZM43,77L44.6,84Q45,87 48,87H60Q63,87 63.4,84L65,77Q54,81 43,77Z" fill="#80D5FB"/>
+  <path d="M80,48H82Q85,48 85,51V57Q85,60 82,60H80Z" fill="#89DBFA"/>
+  <path d="M54,30A24,24 0,1 1,53.99 30" fill="none" stroke="#364949" stroke-width="6.4" stroke-linecap="round"/>
+  <path d="M34.34,40.23A24,24 0,1 0,54 30" fill="none" stroke="#C0F77A" stroke-width="6.4" stroke-linecap="round"/>
+  <path d="M39.1,33.9a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" fill="#C0F77A"/>
+  <path d="M56.6,37.9Q57.8,36.5 57.6,38.8L55.7,50.4H64.6Q66.3,50.4 65.2,52L51.3,70.1Q50,71.9 50.4,69.4L52.3,57.5H43.4Q41.7,57.5 42.9,55.8Z" fill="#EEFFE1"/>
+</svg>

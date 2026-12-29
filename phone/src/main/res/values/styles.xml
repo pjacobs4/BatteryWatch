@@ -1,0 +1,10 @@
+<resources>
+    <color name="icon_surface">#102023</color>
+    <style name="PhoneTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C1011</item>
+        <item name="android:colorAccent">#C4F780</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
